@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Sign Language Translator (SignBridge AI)
 
 **Submitted By:** Farhan Ali  
@@ -45,3 +46,7 @@ npm run dev
 ```bash
 npm run build
 ```
+=======
+# Ai-sign
+this is my last  project  complete
+>>>>>>> de43c641d6a18001d8f67db34222a45aeed27860
