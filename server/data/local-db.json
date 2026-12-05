@@ -1,0 +1,48 @@
+{
+  "users": [],
+  "translations": [],
+  "lessonProgress": [],
+  "vocabulary": [],
+  "trainingVideos": [],
+  "languageConfig": {
+    "key": "languages",
+    "defaultSignLanguage": "PSL",
+    "signLanguages": [
+      {
+        "code": "PSL",
+        "name": "Pakistan Sign Language (PSL)",
+        "enabled": true
+      },
+      {
+        "code": "ASL",
+        "name": "American Sign Language (ASL)",
+        "enabled": true
+      },
+      {
+        "code": "BSL",
+        "name": "British Sign Language (BSL)",
+        "enabled": true
+      }
+    ],
+    "spokenLanguages": [
+      {
+        "code": "en",
+        "name": "English",
+        "nativeName": "English",
+        "enabled": true
+      },
+      {
+        "code": "ur",
+        "name": "Urdu",
+        "nativeName": "اردو",
+        "enabled": true
+      },
+      {
+        "code": "sd",
+        "name": "Sindhi",
+        "nativeName": "سنڌي",
+        "enabled": true
+      }
+    ]
+  }
+}

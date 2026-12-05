@@ -1,0 +1,6 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+numpy==2.2.2
+pydantic==2.10.6
